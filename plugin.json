@@ -1,0 +1,17 @@
+{
+  "name": "dat-customer-rfm-ltv-clustering",
+  "displayName": "Customer Segmentation Using RFM Scoring and LTV Quartiles (Phân khúc khách hàng bằng điểm RFM và tứ phân vị LTV)",
+  "version": "1.0.0",
+  "author": {
+    "name": "Vietnam Enterprise Community Development Co., Ltd. (VBC)",
+    "url": "https://github.com/vbc-official"
+  },
+  "repository": "https://github.com/vbc-official/dat-customer-rfm-ltv-clustering",
+  "homepage": "https://github.com/vbc-official",
+  "description": "Customer Segmentation Using RFM Scoring and LTV Quartiles | Phân khúc khách hàng bằng điểm RFM và tứ phân vị LTV - Phân nhóm khách hàng dựa trên chấm điểm Recency, Frequency",
+  "logo": "assets/icon.svg",
+  "suggestedPrompts": [
+    "Apply dat-customer-rfm-ltv-clustering (Phân khúc khách hàng bằng điểm RFM và tứ phân vị LTV) to my current task",
+    "Validate inputs and checklist for dat-customer-rfm-ltv-clustering"
+  ]
+}
